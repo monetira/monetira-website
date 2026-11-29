@@ -15,6 +15,9 @@ export default function Privacy() {
       <section className="section">
         <div className="wrap narrow prose">
           <p>
+            Monetira.com is operated by Sevenfold, LLC d/b/a Monetira ("Monetira," "we," "us" or "our").
+          </p>
+          <p>
             Monetira collects contact and business information that you voluntarily provide to respond to inquiries,
             perform business reviews and deliver requested services.
           </p>

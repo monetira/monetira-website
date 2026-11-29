@@ -190,6 +190,7 @@ p + p { margin-top: 1rem; }
 .foot nav a { color: #E8D3A8; font-weight: 600; text-decoration: none; margin-left: 20px; }
 .foot nav a:hover { color: var(--white); }
 .foot small { display: block; color: #BDB7AA; font-size: .9rem; margin-top: 4px; }
+.foot .foot-legal { width: 100%; margin-top: -12px; font-size: .82rem; color: #A9A397; }
 
 /* Responsive */
 @media (max-width: 980px) {

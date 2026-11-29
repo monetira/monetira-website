@@ -20,6 +20,7 @@ export default function Footer() {
           &copy; {new Date().getFullYear()} Monetira &middot;{' '}
           <a href={`mailto:${site.contactEmail}`} style={{ color: '#E8D3A8' }}>{site.contactEmail}</a>
         </small>
+        <small className="foot-legal">Monetira is a DBA of Sevenfold, LLC.</small>
       </div>
     </footer>
   )
