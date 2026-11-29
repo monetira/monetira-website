@@ -1,6 +1,6 @@
 import HeroPhoto from '../components/HeroPhoto'
 import { Link } from 'react-router-dom'
-import { site } from '../data/site'
+import { site, asset, SCORECARD_PATH } from '../data/site'
 
 const checklist = [
   { title: 'Follow up on every completed job within 3 days', note: 'Repeat requests depend on memory, not a routine.', pri: ['High priority', 'p-high'], effort: 'Low effort' },
@@ -221,7 +221,9 @@ export default function Home() {
           <p>Tell us a little about your business, and we'll follow up with next steps for your review.</p>
           <div className="cta-row">
             <Link className="btn btn-white" to="/contact">Request a Business Review</Link>
+            <a className="btn btn-outline" href={asset(SCORECARD_PATH)} download>Get Your Free Business Scorecard</a>
           </div>
+          <p className="final-free-note">Free download. No email address or registration required.</p>
           <p className="brand-line">Every Customer Matters. Every Dollar Counts.</p>
         </div>
       </section>

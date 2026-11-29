@@ -2,7 +2,7 @@
 // Real text over a dark teal background, with the magnifying glass photo
 // blended in on the right. No slideshow, no animation.
 import { Link } from 'react-router-dom'
-import { asset } from '../data/site'
+import { asset, SCORECARD_PATH } from '../data/site'
 
 export default function HeroPhoto() {
   return (
@@ -24,6 +24,13 @@ export default function HeroPhoto() {
           business.
         </p>
         <Link className="hero3-btn" to="/contact">Request a Business Review</Link>
+        <div className="hero3-free">
+          <a className="hero3-btn2" href={asset(SCORECARD_PATH)} download>
+            Get Your Free Business Scorecard
+          </a>
+          <p className="hero3-free-desc">15 things every small business owner should check.</p>
+          <p className="hero3-free-note">Free download. No email address or registration required.</p>
+        </div>
       </div>
     </section>
   )
