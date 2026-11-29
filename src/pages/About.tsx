@@ -11,20 +11,20 @@ const foundation = [
   'Strategic planning and operational improvement',
 ]
 
-// Approved Nov 29, 2026. Examples from the founder's career before Monetira,
+// Approved Nov 29, 2026 (third-person revision). Examples from the founder's career before Monetira,
 // not Monetira client engagements. No employer names or financial results.
 const experience = [
   [
     'Turning a Customer Complaint Into Revenue',
-    "While managing national client accounts, I identified a recurring problem involving damage to high-end chandeliers during routine cleaning. I researched specialty vendors, negotiated a partnership and introduced a new service that addressed the client's needs while creating an additional revenue stream.",
+    "While managing national client accounts, Monetira's founder identified a recurring problem involving damage to high-end chandeliers during routine cleaning. After researching specialty vendors, the founder negotiated a partnership and introduced a new service that addressed the client's needs while creating an additional revenue stream.",
   ],
   [
     'Recognizing an Untapped Business Opportunity',
-    'While managing a healthcare practice, I recognized an unmet need for medical equipment patients could use at home. Through supplier research and business development, I established an independent medical equipment business that expanded from an initial product offering into multiple product categories.',
+    "While managing a healthcare practice, Monetira's founder recognized an unmet need for medical equipment patients could use at home. Through supplier research and business development, the founder established an independent medical equipment business that expanded from an initial product offering into multiple product categories.",
   ],
   [
     'Managing Change Without Losing Customers',
-    'When a healthcare operation with more than 100 employees faced a required relocation, I helped manage the transition by addressing employee concerns, coordinating operational changes and maintaining communication to protect staff retention, patient relationships and referral continuity.',
+    "When a healthcare operation with more than 100 employees faced a required relocation, Monetira's founder helped manage the transition by addressing employee concerns, coordinating operational changes and maintaining communication to protect staff retention, patient relationships and referral continuity.",
   ],
 ]
 
@@ -73,14 +73,15 @@ export default function About() {
             <span className="eyebrow">Professional Experience</span>
             <h2 id="experience-title">Experience That Makes a Difference</h2>
             <p className="lede">
-              These examples come from our founder's professional career before Monetira. They are not Monetira client
-              engagements.
+              Monetira brings decades of hands-on business experience in identifying opportunities, improving operations
+              and solving complex business challenges. The following examples highlight experience gained prior to
+              founding Monetira.
             </p>
           </div>
           <div className="exp-grid">
             {experience.map(([title, story]) => (
               <article className="exp-card" key={title}>
-                <span className="exp-label">From my professional career</span>
+                <span className="exp-label">Professional Experience</span>
                 <h3>{title}</h3>
                 <p>{story}</p>
               </article>
