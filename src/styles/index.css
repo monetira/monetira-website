@@ -336,6 +336,15 @@ p + p { margin-top: 1rem; }
   box-shadow: 0 6px 18px rgba(0, 0, 0, .28); }
 .hero3-btn:hover { color: #1A1D1E; background: linear-gradient(180deg, #F3D28A 0%, #E0B358 100%); }
 .hero3-btn:focus-visible { outline: 3px solid #F8F5EE; outline-offset: 3px; }
+/* Secondary hero CTA: free scorecard download (Phase 1) */
+.hero3-free { margin-top: 30px; max-width: 600px; }
+.hero3-btn2 { display: inline-block; font-family: var(--sans); font-weight: 700; font-size: 1.1rem; line-height: 1.2; text-decoration: none;
+  color: #F8F5EE; background: transparent; border: 2px solid #F8F5EE; padding: 14px 28px; border-radius: 16px; }
+.hero3-btn2:hover { color: #1A1D1E; background: #F8F5EE; }
+.hero3-btn2:focus-visible { outline: 3px solid #E2B65C; outline-offset: 3px; }
+.hero3-free-desc { margin-top: 14px; font-size: 1.08rem; line-height: 1.5; color: #EDE8DD; }
+.hero3-free-note { margin-top: 4px; font-size: .98rem; line-height: 1.5; color: #EDE8DD; }
+.final .final-free-note { margin-top: 14px; font-size: .98rem; }
 
 /* Brand statement: kept whole, understated */
 .final .brand-line { text-wrap: balance; margin-top: 30px; font-family: var(--serif); font-weight: 700; font-size: 1.02rem; letter-spacing: .03em; color: #F3E8D3; }
@@ -354,6 +363,8 @@ p + p { margin-top: 1rem; }
   .hero3-swoosh { margin: 10px 0 20px 2%; }
   .hero3-lede { font-size: 1.15rem; margin-bottom: 28px; }
   .hero3-btn { display: block; text-align: center; font-size: 1.15rem; padding: 17px 20px; }
+  .hero3-free { margin-top: 22px; }
+  .hero3-btn2 { display: block; text-align: center; font-size: 1.05rem; padding: 15px 20px; }
 }
 
 /* About Us page */
@@ -366,6 +377,14 @@ p + p { margin-top: 1rem; }
 .foundation ul { list-style: none; }
 .foundation li { position: relative; padding: 12px 0 12px 26px; border-top: 1px solid var(--line); font-size: 1.02rem; line-height: 1.5; color: var(--charcoal); }
 .foundation li::before { content: ""; position: absolute; left: 2px; top: 21px; width: 9px; height: 9px; background: var(--gold); transform: rotate(45deg); }
+/* About: Experience That Makes a Difference (Phase 1) */
+.experience { border-top: 1px solid var(--line); }
+.exp-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.exp-card { background: var(--white); border: 1px solid var(--line); border-top: 5px solid var(--teal); border-radius: 8px; padding: 28px 26px; }
+.exp-label { display: block; font-weight: 700; font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; color: var(--teal); margin-bottom: 10px; }
+.exp-card h3 { font-size: 1.3rem; line-height: 1.3; margin-bottom: 12px; }
+.exp-card p { font-size: 1.02rem; line-height: 1.65; color: var(--ink-soft); }
+@media (max-width: 900px) { .exp-grid { grid-template-columns: 1fr; gap: 18px; } }
 .about-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }
 .about-pair h2 { font-size: 1.7rem; margin-bottom: 1rem; }
 .about-pair p { margin-bottom: 1rem; }

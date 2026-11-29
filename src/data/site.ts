@@ -88,6 +88,9 @@ export const navLinks = [
 export const formatPrice = (amount: number) =>
   new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(amount)
 
+// Free Business Scorecard PDF (file lives in public/downloads/)
+export const SCORECARD_PATH = 'downloads/monetira-business-scorecard.pdf'
+
 // Builds the path to a file in the public folder (works in preview and live builds)
 export const asset = (path: string) =>
   path.startsWith('data:') ? path : `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`
