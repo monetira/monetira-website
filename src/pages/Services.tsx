@@ -34,6 +34,13 @@ export default function Services() {
 
       <section className="section">
         <div className="wrap">
+          <div className="partner-callout">
+            <div>
+              <h2>For Bookkeeping and Accounting Firms</h2>
+              <p>Business reviews and project support for your small-business clients.</p>
+            </div>
+            <Link className="btn btn-primary" to="/bookkeeping-partners">Explore Partner Services</Link>
+          </div>
           <div className="svc-grid">
             {services.map((s) => (
               <div className="svc" key={s.title}>
@@ -43,9 +50,6 @@ export default function Services() {
               </div>
             ))}
           </div>
-          <p className="note-box">
-            <Link to="/bookkeeping-partners">Client support for bookkeeping and accounting firms</Link>
-          </p>
           <p className="note-box">
             Additional services are available by request and quoted individually. Availability is limited so each
             project gets proper attention. Website examples can be provided privately upon request.

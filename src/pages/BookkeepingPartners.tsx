@@ -10,6 +10,9 @@ export default function BookkeepingPartners() {
             When a small-business client needs help beyond your team’s capacity, Monetira can step in for a defined project.
             I bring experience in healthcare operations, business-to-business account management, and vendor negotiation.
           </p>
+          <a className="btn btn-primary partner-email-top" href={`mailto:${site.contactEmail}?subject=Bookkeeping%20partner%20inquiry`}>
+            Email Monetira
+          </a>
         </div>
       </section>
 
