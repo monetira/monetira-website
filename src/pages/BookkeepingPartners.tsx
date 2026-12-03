@@ -8,7 +8,7 @@ export default function BookkeepingPartners() {
           <h1>Client Support for Bookkeeping and Accounting Firms</h1>
           <p className="lede">
             When a small-business client needs help beyond your team’s capacity, Monetira can step in for a defined project.
-            I bring experience in healthcare operations, business-to-business account management, and vendor negotiation.
+            We bring experience in healthcare operations, business-to-business account management, and vendor negotiation.
           </p>
           <a className="btn btn-primary partner-email-top" href={`mailto:${site.contactEmail}?subject=Bookkeeping%20partner%20inquiry`}>
             Email Monetira
@@ -21,14 +21,14 @@ export default function BookkeepingPartners() {
           <div className="svc">
             <h2>Snapshot Audits</h2>
             <p>
-              When a client is unsure where to start, I review how their business handles billing, customer follow-up,
+              When a client is unsure where to start, We review how their business handles billing, customer follow-up,
               vendor costs, and everyday operations. They get a short report with prioritized findings and practical next steps.
             </p>
           </div>
           <div className="svc">
             <h2>Project and Overflow Support</h2>
             <p>
-              When your team already knows what needs doing, I can help with overdue business invoice follow-up,
+              When your team already knows what needs doing, we can help with overdue business invoice follow-up,
               tracking down billing discrepancies, or reviewing upcoming vendor renewals. We agree on the scope,
               hours, and rate before work begins.
             </p>
@@ -39,7 +39,7 @@ export default function BookkeepingPartners() {
       <section className="final">
         <div className="wrap">
           <h2>Have a client or project in mind?</h2>
-          <p>Tell me what they need help with, and we can see if it’s a fit.</p>
+          <p>Tell us what your client needs help with, and we’ll see if it’s a fit.</p>
           <a className="btn btn-white" href={`mailto:${site.contactEmail}?subject=Bookkeeping%20partner%20inquiry`}>
             Email Monetira
           </a>
