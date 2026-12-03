@@ -44,6 +44,9 @@ export default function Services() {
             ))}
           </div>
           <p className="note-box">
+            <Link to="/bookkeeping-partners">Client support for bookkeeping and accounting firms</Link>
+          </p>
+          <p className="note-box">
             Additional services are available by request and quoted individually. Availability is limited so each
             project gets proper attention. Website examples can be provided privately upon request.
           </p>
