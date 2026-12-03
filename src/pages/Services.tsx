@@ -34,6 +34,13 @@ export default function Services() {
 
       <section className="section">
         <div className="wrap">
+          <div className="partner-callout">
+            <div>
+              <h2>For Bookkeeping and Accounting Firms</h2>
+              <p>Business reviews and project support for your small-business clients.</p>
+            </div>
+            <Link className="btn btn-primary" to="/bookkeeping-partners">Explore Partner Services</Link>
+          </div>
           <div className="svc-grid">
             {services.map((s) => (
               <div className="svc" key={s.title}>

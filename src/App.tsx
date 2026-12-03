@@ -5,6 +5,7 @@ import Navigation from './components/Navigation'
 import Footer from './components/Footer'
 import Home from './pages/Home'
 import Services from './pages/Services'
+import BookkeepingPartners from './pages/BookkeepingPartners'
 import About from './pages/About'
 // Older pages (Work, WebsiteVision, Audit, Snapshot, src/legacy) are kept in the
 // project but are no longer linked or routed. Portfolio now lives on /services.
@@ -53,6 +54,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/services" element={<Services />} />
+          <Route path="/bookkeeping-partners" element={<BookkeepingPartners />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/privacy" element={<Privacy />} />
