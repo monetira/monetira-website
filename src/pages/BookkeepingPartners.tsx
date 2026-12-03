@@ -21,7 +21,7 @@ export default function BookkeepingPartners() {
           <div className="svc">
             <h2>Snapshot Audits</h2>
             <p>
-              When a client is unsure where to start, We review how their business handles billing, customer follow-up,
+              When a client is unsure where to start, we review how their business handles billing, customer follow-up,
               vendor costs, and everyday operations. They get a short report with prioritized findings and practical next steps.
             </p>
           </div>
