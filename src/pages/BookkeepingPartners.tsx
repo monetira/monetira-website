@@ -19,7 +19,7 @@ export default function BookkeepingPartners() {
       <section className="section" aria-label="Services for bookkeeping and accounting firms">
         <div className="wrap svc-grid partner-services">
           <div className="svc">
-            <h2>Snapshot Audits</h2>
+            <h2>Business Snapshot Reviews</h2>
             <p>
               When a client is unsure where to start, we review how their business handles billing, customer follow-up,
               vendor costs, and everyday operations. They get a short report with prioritized findings and practical next steps.
@@ -32,6 +32,20 @@ export default function BookkeepingPartners() {
               tracking down billing discrepancies, or reviewing upcoming vendor renewals. We agree on the scope,
               hours, and rate before work begins.
             </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="section section-ivory" aria-labelledby="partnership-title">
+        <div className="wrap">
+          <div className="partner-options">
+            <h2 id="partnership-title">Flexible Partnership Options</h2>
+            <p>
+              Whether you prefer to refer clients directly to Monetira or offer our services under your own firm's brand,
+              we provide flexible partnership arrangements, including white-label business reviews and behind-the-scenes
+              project support.
+            </p>
+            <p>We complement your existing services while helping you maintain and strengthen your client relationships.</p>
           </div>
         </div>
       </section>
