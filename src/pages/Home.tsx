@@ -1,4 +1,5 @@
 import HeroPhoto from '../components/HeroPhoto'
+import VideoDemo from '../components/VideoDemo'
 import { Link } from 'react-router-dom'
 import { site, asset, SCORECARD_PATH } from '../data/site'
 
@@ -64,6 +65,27 @@ export default function Home() {
   return (
     <>
       <HeroPhoto />
+
+      <section className="section section-ivory video-section" aria-labelledby="video-title">
+        <div className="wrap">
+          <div className="video-head">
+            <h2 id="video-title">What Opportunities Are Hiding Inside Your Business?</h2>
+            <p>
+              See how a Monetira Business Snapshot Review identifies hidden expenses, missed revenue opportunities and
+              practical ways to improve your business.
+            </p>
+          </div>
+          <div className="video-wrap">
+            <VideoDemo />
+            <p className="video-caption">
+              The business and financial figures shown in this video are fictional and for illustrative purposes only.
+            </p>
+          </div>
+          <div className="video-cta">
+            <Link className="btn btn-primary" to="/contact">Request Your Business Snapshot Review</Link>
+          </div>
+        </div>
+      </section>
 
       <section className="section">
         <div className="wrap receive-grid">

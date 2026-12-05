@@ -451,3 +451,27 @@ p + p { margin-top: 1rem; }
   .partner-options h2 { font-size: 1.5rem; }
   .partner-options p { font-size: 1.05rem; }
 }
+
+/* Homepage demonstration video (below the hero) */
+.video-head { max-width: 760px; margin: 0 auto 36px; text-align: center; }
+.video-head h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); margin-bottom: 14px; }
+.video-head p { font-size: 1.15rem; line-height: 1.65; }
+.video-wrap { width: 80%; margin: 0 auto; }
+.video-frame { position: relative; aspect-ratio: 16 / 9; background: #143F42; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(20, 63, 66, .18); }
+.video-frame iframe, .video-facade { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video-facade { padding: 0; cursor: pointer; background: linear-gradient(135deg, #143F42 0%, #1D5C60 100%); }
+.video-facade img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.video-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 78px; height: 78px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; padding-left: 4px; color: #1A1D1E;
+  background: linear-gradient(180deg, #EEC772 0%, #D9A94A 100%); box-shadow: 0 6px 20px rgba(0, 0, 0, .35); }
+.video-facade:hover .video-play { background: linear-gradient(180deg, #F3D28A 0%, #E0B358 100%); }
+.video-facade:focus-visible { outline: 3px solid #D9A94A; outline-offset: 3px; }
+.video-caption { margin-top: 14px; text-align: center; font-size: .9rem; color: #66625A; }
+.video-cta { margin-top: 30px; text-align: center; }
+@media (max-width: 720px) {
+  .video-wrap { width: 100%; }
+  .video-head { margin-bottom: 26px; }
+  .video-head p { font-size: 1.05rem; }
+  .video-play { width: 62px; height: 62px; }
+  .video-cta .btn { width: 100%; }
+}
