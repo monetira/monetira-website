@@ -76,6 +76,7 @@ export default function Home() {
             </p>
           </div>
           <div className="video-wrap">
+            <p className="video-lead">Watch the 5-minute demonstration.</p>
             <VideoDemo />
             <p className="video-caption">
               The business and financial figures shown in this video are fictional and for illustrative purposes only.
