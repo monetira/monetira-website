@@ -9,3 +9,44 @@
 
 # Each page has its own index.html (written by scripts/copy-404.mjs), so no
 # catch-all redirect is needed. Unknown addresses show dist/404.html.
+
+# Dec 13, 2026 repositioning. 301 = permanent move, so old links and search
+# results land on the new pages. Approved: /services and /bookkeeping-partners.
+[[redirects]]
+  from = "/services"
+  to = "/capabilities"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/bookkeeping-partners"
+  to = "/partners"
+  status = 301
+  force = true
+
+# Approved Dec 13, 2026: retired small-business and website-studio pages.
+# They are not routed in the app (they currently show the 404 page); these send
+# any old links to the homepage instead.
+[[redirects]]
+  from = "/snapshot"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/audit"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/work"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/website-vision"
+  to = "/"
+  status = 301
+  force = true

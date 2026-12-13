@@ -26,12 +26,16 @@ export const site = {
   // is labeled "not yet connected" and visitors are shown the email address.
   // Public project inquiry form, embedded on the Contact page.
   contactTallyUrl: 'https://tally.so/r/9N7vyp',
+  // NEW "Monetira Inquiry" form for the repositioned Contact page (Dec 13, 2026).
+  // Paste its published link here. While blank, the Contact page shows the email
+  // address instead of a form. The old form above (contactTallyUrl) is kept, unused.
+  inquiryTallyUrl: 'https://tally.so/r/Z9dQMe',
   // Private Website Vision questionnaire for clients (page /website-vision, not in the menu).
   visionTallyUrl: 'https://tally.so/r/e5a2Vo',
   formProviderName: 'Tally', // shown in the Privacy Policy
 
   // Privacy Policy "last updated" date
-  privacyLastUpdated: 'November 29, 2026',
+  privacyLastUpdated: 'December 13, 2026',
 
   // Homepage testimonials. Both approved Nov 26, 2026 (C.P. and C.M.).
   // Set to false to hide them on the live site.

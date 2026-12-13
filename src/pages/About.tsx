@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 
-// About Us page: approved copy (Nov 26, 2026). Business voice ("we", "our").
+// About Us page: approved copy (Nov 26, 2026), revised for the Dec 13, 2026 repositioning.
+// Business voice ("we", "our").
 // No personal name, photo, or employer names at this time.
 const foundation = [
   "Bachelor's degree in Organizational Leadership, Texas A&M University",
@@ -26,6 +27,11 @@ const experience = [
     'Managing Change Without Losing Customers',
     "When a healthcare operation with more than 100 employees faced a required relocation, Monetira's founder helped manage the transition by addressing employee concerns, coordinating operational changes and maintaining communication to protect staff retention, patient relationships and referral continuity.",
   ],
+  // Added Dec 13, 2026. No exact financial figures at this time.
+  [
+    'Rebuilding a Practice Around a Changing Reimbursement Landscape',
+    "When reimbursement changes threatened the sustainability of a single-provider practice, Monetira's founder helped lead its transformation into a multidisciplinary medical practice with a physician medical director and specialized care programs, achieving substantial revenue growth and expanding its patient base.",
+  ],
 ]
 
 export default function About() {
@@ -43,16 +49,17 @@ export default function About() {
         <div className="wrap about-grid">
           <div className="about-copy">
             <p>
-              Monetira was founded on a simple belief: small-business owners deserve access to experienced business
-              guidance without the complexity and expense often associated with traditional consulting.
+              Monetira was founded to provide established organizations and professional service firms with
+              experienced, independent support in financial recovery, vendor optimization, revenue integrity and
+              operational performance.
             </p>
             <p>
               Our foundation is built on years of professional experience in business operations, healthcare
               management, national client engagement, vendor management and organizational leadership.
             </p>
             <p>
-              We understand the challenges of managing expenses, maintaining customer relationships, coordinating
-              operations and identifying opportunities for improvement.
+              We understand how money is lost in day-to-day operations, through overlooked vendor charges, billing gaps
+              and processes no one has had time to review.
             </p>
           </div>
           <aside className="foundation" aria-labelledby="foundation-title">
@@ -78,7 +85,7 @@ export default function About() {
               founding Monetira.
             </p>
           </div>
-          <div className="exp-grid">
+          <div className="exp-grid exp-grid-2">
             {experience.map(([title, story]) => (
               <article className="exp-card" key={title}>
                 <span className="exp-label">Professional Experience</span>
@@ -95,36 +102,32 @@ export default function About() {
           <div>
             <h2>An Independent Perspective</h2>
             <p>
-              When you're busy running a business, it can be difficult to step back and recognize where improvements
-              can be made.
+              Organizations and their advisors are often too close to daily operations to see where money is slipping
+              away. Monetira provides an independent perspective, helping identify overlooked opportunities and document
+              what deserves attention first. Our approach is straightforward, collaborative and focused on practical
+              results.
             </p>
-            <p>
-              Monetira provides an independent perspective, helping business owners identify overlooked opportunities and
-              determine which actions deserve their attention first.
-            </p>
-            <p>Our approach is straightforward, personalized and focused on practical recommendations.</p>
           </div>
           <div>
-            <h2>Beyond the Business Review</h2>
+            <h2>Working Alongside Established Firms</h2>
             <p>
-              When additional assistance is needed, Monetira also offers professional website design, website updates
-              and selected implementation services.
+              Monetira works with recovery, consulting, procurement and advisory firms on a project, subcontract or
+              white-label basis, adding experienced capacity when it is needed.
             </p>
-            <p>
-              Our goal is to help small businesses make informed decisions, operate more efficiently and build a
-              stronger foundation for the future.
-            </p>
-            <p><Link to="/services">See Additional Services</Link></p>
+            <p><Link to="/partners">Explore a Partnership</Link></p>
           </div>
         </div>
       </section>
 
       <section className="final">
         <div className="wrap">
-          <h2>Ready for a clear view of your business?</h2>
-          <p>Start with a short inquiry. We'll reply with next steps for your review.</p>
-          <div className="cta-row"><Link className="btn btn-white" to="/contact">Request a Business Review</Link></div>
-          <p className="brand-line">Every Customer Matters. Every Dollar Counts.</p>
+          <h2>Looking for experienced project support?</h2>
+          <p>Tell us about your firm or project, and we'll reply to discuss fit.</p>
+          <div className="cta-row">
+            <Link className="btn btn-white" to="/partners">Explore a Partnership</Link>
+            <Link className="btn btn-outline" to="/contact">Contact Monetira</Link>
+          </div>
+          <p className="brand-line">Every Dollar Counts.</p>
         </div>
       </section>
     </>

@@ -2,28 +2,28 @@
   "siteUrl": "https://monetira.com",
   "pages": {
     "/": {
-      "title": "Monetira | Independent Business Reviews for Small Business Owners",
-      "description": "Too many expenses, not enough sales? Monetira provides independent business reviews with practical findings and a prioritized action plan, so you know where to focus first."
+      "title": "Monetira | Independent Consulting and Project Support",
+      "description": "Independent consulting and project support for organizations and professional service firms in financial recovery, vendor optimization and revenue integrity."
     },
-    "/services": {
-      "title": "Additional Services | Monetira",
-      "description": "Website design, website updates, and selected implementation assistance from Monetira, offered by request alongside our business reviews."
+    "/capabilities": {
+      "title": "Capabilities | Monetira",
+      "description": "Vendor credit and AP recovery, contract and billing discrepancies, revenue integrity, vendor optimization, healthcare operations and operational performance."
     },
-    "/bookkeeping-partners": {
-      "title": "Client Support for Bookkeeping and Accounting Firms | Monetira",
-      "description": "Business Snapshot Reviews and project support for bookkeeping and accounting firms, including business invoice follow-up, billing discrepancies, and vendor renewals."
+    "/partners": {
+      "title": "Partner With Us | Monetira",
+      "description": "Project, subcontract, white-label and referral partnerships for recovery, revenue cycle, procurement, accounting and consulting firms."
     },
     "/about": {
       "title": "About Us | Monetira",
-      "description": "Monetira gives small-business owners an independent perspective, built on real experience in business operations, healthcare management, client engagement and vendor management."
+      "description": "Monetira brings decades of experience in healthcare business operations, national client engagement and vendor management to organizations and professional service firms."
     },
     "/contact": {
-      "title": "Request a Business Review | Monetira",
-      "description": "Tell us about your business and your main concerns. We'll reply by email with next steps for your review, with no obligation."
+      "title": "Start a Conversation | Monetira",
+      "description": "Tell us about your firm, project or support needs. We'll reply by email to discuss fit, scope and availability."
     },
     "/privacy": {
       "title": "Privacy Policy | Monetira",
-      "description": "How Monetira collects and uses information from inquiries and business reviews, including the third-party and AI-assisted tools that help process it."
+      "description": "How Monetira collects and uses information from inquiries and client engagements, including the third-party and AI-assisted tools that support our work."
     }
   }
 }
