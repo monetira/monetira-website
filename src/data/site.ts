@@ -29,7 +29,7 @@ export const site = {
   // NEW "Monetira Inquiry" form for the repositioned Contact page (Dec 13, 2026).
   // Paste its published link here. While blank, the Contact page shows the email
   // address instead of a form. The old form above (contactTallyUrl) is kept, unused.
-  inquiryTallyUrl: '',
+  inquiryTallyUrl: 'https://tally.so/r/Z9dQMe',
   // Private Website Vision questionnaire for clients (page /website-vision, not in the menu).
   visionTallyUrl: 'https://tally.so/r/e5a2Vo',
   formProviderName: 'Tally', // shown in the Privacy Policy
