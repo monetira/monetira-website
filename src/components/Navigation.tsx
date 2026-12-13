@@ -5,9 +5,9 @@ import { Menu, X } from 'lucide-react'
 
 const links = [
   { to: '/', label: 'Home' },
-  { to: '/#how', label: 'How It Works' },
-  { to: '/services', label: 'Additional Services' },
-  { to: '/about', label: 'About Us' },
+  { to: '/capabilities', label: 'Capabilities' },
+  { to: '/partners', label: 'Partner With Us' },
+  { to: '/about', label: 'About' },
   { to: '/contact', label: 'Contact' },
 ]
 

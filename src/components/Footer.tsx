@@ -7,11 +7,12 @@ export default function Footer() {
       <div className="wrap foot">
         <div>
           <span className="word">Monetira</span>
-          <small>Business Efficiency &amp; Opportunity Reviews</small>
-          <small className="foot-brand">Every Customer Matters. Every Dollar Counts.</small>
+          <small>Independent Consulting and Project Support</small>
+          <small className="foot-brand">Every Dollar Counts.</small>
         </div>
         <nav aria-label="Footer">
-          <Link to="/services">Additional Services</Link>
+          <Link to="/capabilities">Capabilities</Link>
+          <Link to="/partners">Partner With Us</Link>
           <Link to="/about">About Us</Link>
           <Link to="/contact">Contact</Link>
           <Link to="/privacy">Privacy</Link>

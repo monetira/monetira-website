@@ -1,6 +1,6 @@
 import { site } from '../data/site'
 
-// Simplified Privacy Policy (approved Nov 26, 2026).
+// Simplified Privacy Policy (approved Nov 26, 2026; revised Dec 13, 2026).
 export default function Privacy() {
   const email = site.contactEmail
   return (
@@ -19,11 +19,15 @@ export default function Privacy() {
           </p>
           <p>
             Monetira collects contact and business information that you voluntarily provide to respond to inquiries,
-            perform business reviews and deliver requested services.
+            perform consulting and project work and deliver requested services.
           </p>
           <p>
             We use third-party services, including Tally, Gmail and AI-assisted tools such as ChatGPT and Claude, to
             support our work. Findings and recommendations are reviewed by a person before delivery.
+          </p>
+          <p>
+            When working on behalf of a partner firm, applicable data handling, confidentiality and AI-use requirements
+            are agreed upon before the engagement begins.
           </p>
           <p>
             We do not sell your information or use it for advertising. Our website does not use advertising or analytics
@@ -31,8 +35,8 @@ export default function Privacy() {
             under their own privacy policies.
           </p>
           <p>
-            Please do not submit passwords, account numbers, sensitive financial documents or personal information about
-            employees or customers.
+            Please do not submit passwords, account numbers, confidential client or financial information, patient
+            information or protected health information (PHI) through our website forms.
           </p>
           <p>Information is retained as reasonably necessary to provide our services and maintain business records.</p>
           <p>

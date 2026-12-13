@@ -1,14 +1,17 @@
 import { useEffect } from 'react'
-import { Routes, Route, useLocation } from 'react-router-dom'
+import { Routes, Route, Navigate, useLocation } from 'react-router-dom'
 import seo from './data/seo.json'
 import Navigation from './components/Navigation'
 import Footer from './components/Footer'
 import Home from './pages/Home'
-import Services from './pages/Services'
-import BookkeepingPartners from './pages/BookkeepingPartners'
+import Capabilities from './pages/Capabilities'
+import Partners from './pages/Partners'
 import About from './pages/About'
-// Older pages (Work, WebsiteVision, Audit, Snapshot, src/legacy) are kept in the
-// project but are no longer linked or routed. Portfolio now lives on /services.
+// Older pages (Services, BookkeepingPartners, Work, WebsiteVision, Audit, Snapshot,
+// src/legacy) are kept in the project but are no longer linked or routed.
+// Dec 13, 2026 repositioning: the previous small-business site is preserved on
+// the branch archive/small-business-site-2026-12. Old addresses are redirected
+// in netlify.toml; the Navigate routes below cover the same moves inside the app.
 import Contact from './pages/Contact'
 import Privacy from './pages/Privacy'
 import NotFound from './pages/NotFound'
@@ -53,8 +56,10 @@ export default function App() {
       <main id="main">
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/services" element={<Services />} />
-          <Route path="/bookkeeping-partners" element={<BookkeepingPartners />} />
+          <Route path="/capabilities" element={<Capabilities />} />
+          <Route path="/partners" element={<Partners />} />
+          <Route path="/services" element={<Navigate to="/capabilities" replace />} />
+          <Route path="/bookkeeping-partners" element={<Navigate to="/partners" replace />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/privacy" element={<Privacy />} />
