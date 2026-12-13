@@ -29,11 +29,18 @@ export default function TallyEmbed({ urlOrId, title, loadingLabel = 'Loading the
       window.Tally.loadEmbeds()
       return
     }
+    // Tally only manages (and auto-sizes) iframes that have data-tally-src and no src yet.
+    // If its script can't load, fall back to a plain iframe so the form still shows.
+    const fallback = () =>
+      document.querySelectorAll<HTMLIFrameElement>('iframe[data-tally-src]:not([src])').forEach((f) => {
+        f.src = f.dataset.tallySrc || ''
+      })
     if (!document.querySelector(`script[src="${src}"]`)) {
       const s = document.createElement('script')
       s.src = src
       s.async = true
       s.onload = () => window.Tally?.loadEmbeds()
+      s.onerror = fallback
       document.body.appendChild(s)
     }
   }, [id])
@@ -55,13 +62,14 @@ export default function TallyEmbed({ urlOrId, title, loadingLabel = 'Loading the
       )}
       <iframe
         data-tally-src={`https://tally.so/embed/${id}?alignLeft=1&transparentBackground=1&dynamicHeight=1`}
-        src={`https://tally.so/embed/${id}?alignLeft=1&transparentBackground=1&dynamicHeight=1`}
         title={title}
         loading="lazy"
         width="100%"
         height="600"
+        frameBorder={0}
+        marginHeight={0}
+        marginWidth={0}
         onLoad={() => setLoaded(true)}
-
       />
       <noscript>
         <a href={`https://tally.so/r/${id}`}>Open the form</a>
