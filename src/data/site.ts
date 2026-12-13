@@ -35,7 +35,7 @@ export const site = {
   formProviderName: 'Tally', // shown in the Privacy Policy
 
   // Privacy Policy "last updated" date
-  privacyLastUpdated: 'November 29, 2026',
+  privacyLastUpdated: 'December 13, 2026',
 
   // Homepage testimonials. Both approved Nov 26, 2026 (C.P. and C.M.).
   // Set to false to hide them on the live site.
