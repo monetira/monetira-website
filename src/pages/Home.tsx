@@ -63,15 +63,13 @@ export default function Home() {
             <div><span className="eyebrow rv">Areas of Focus</span><h2 id="focus-h" className="rv">Where Monetira adds value.</h2></div>
             <div><span className="hint rv" aria-hidden="true"><i></i>Select an image to look closer</span></div>
           </div>
-          <div className="mosaic">
+          <div className="gallery">
             {focusAreas.map((a, i) => (
-              <button type="button" className={`pn p${i + 1}`} data-i={i} key={a.id} aria-label={`Look closer: ${a.title}`}>
-                <img src={asset(focusImages[a.id].src)} alt={focusImages[a.id].alt} loading="lazy" width={512} height={512} />
-                <span className="open" aria-hidden="true">+</span>
-                <span className="cap-t"><span className="num" aria-hidden="true">0{i + 1}</span><h3>{a.title}</h3></span>
+              <button type="button" className="pn rv" data-i={i} key={a.id} style={{ transitionDelay: `${(i % 2) * 0.12}s` }} aria-label={`Look closer: ${a.title}`}>
+                <span className="ph"><img src={asset(focusImages[a.id].src)} alt={focusImages[a.id].alt} loading="lazy" width={512} height={512} /></span>
+                <span className="cap"><span className="num" aria-hidden="true">0{i + 1}</span><h3>{a.title}</h3><span className="plus" aria-hidden="true">+</span></span>
               </button>
             ))}
-            <span className="ghostnum" aria-hidden="true">06</span>
           </div>
           <p className="disc">{imageDisclosure}</p>
         </div>
@@ -312,7 +310,7 @@ function startHome(go: (to: string) => void): () => void {
   }
   function open(i: number, btn: HTMLElement) {
     cur = i; opener = btn; fill(i); ov.hidden = false
-    const r = pns[i].getBoundingClientRect()
+    const r = (pns[i].querySelector('.ph') ?? pns[i]).getBoundingClientRect()
     fig.style.transition = 'none'; place(r); void fig.offsetWidth; fig.style.transition = ''
     requestAnimationFrame(() => { ov.classList.add('open'); place(target()) })
     document.body.style.overflow = 'hidden'
@@ -320,7 +318,7 @@ function startHome(go: (to: string) => void): () => void {
   }
   function closeNow() { ov.classList.remove('open'); ov.hidden = true; document.body.style.overflow = '' }
   function close() {
-    const r = pns[cur].getBoundingClientRect()
+    const r = (pns[cur].querySelector('.ph') ?? pns[cur]).getBoundingClientRect()
     ov.classList.remove('open'); place(r)
     timers.push(window.setTimeout(() => { ov.hidden = true; document.body.style.overflow = ''; opener?.focus() }, reduce ? 0 : 760))
   }
