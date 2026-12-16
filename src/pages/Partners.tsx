@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 
 // Partner With Us (approved Dec 13, 2026, Section 3). Replaces /bookkeeping-partners,
-// which now redirects here. The old page file (BookkeepingPartners.tsx) is kept, unrouted.
+// which now redirects here. Redesign launched Dec 2026: split stage, pull statement, triptych.
 
 const firms = [
   'Recovery audit firms',
@@ -35,66 +35,53 @@ const options = [
 export default function Partners() {
   return (
     <>
-      <section className="page-head">
+      <section className="phead">
         <div className="wrap">
-          <span className="eyebrow">Partner With Us</span>
-          <h1>Experienced Support for Firms That Find and Recover Value</h1>
-          <p className="lede">
+          <span className="eyebrow rv">Partner With Us</span>
+          <h1 className="rv">Experienced Support for Firms That Find and Recover Value</h1>
+          <p className="lede rv">
             Monetira works alongside established firms as an independent consultant and project resource, adding
             experienced capacity for recovery, revenue integrity, vendor and operational engagements.
           </p>
-          <div className="cta-row">
-            <Link className="btn btn-primary" to="/contact">Start a Conversation</Link>
-          </div>
+          <div className="ctas rv"><Link className="btn solid" to="/contact">Start a Conversation</Link></div>
+        </div>
+        <span className="ghost" aria-hidden="true">&amp;</span>
+      </section>
+
+      <section className="stage2" aria-label="Who we work with and how we support them">
+        <div className="who">
+          <h2 className="rv">Who We Work With</h2>
+          <ol>{firms.map((f) => <li className="rv" key={f}>{f}</li>)}</ol>
+        </div>
+        <div className="how">
+          <h2 className="rv">How Monetira Can Support Your Team</h2>
+          <ul>{support.map((s) => <li className="rv" key={s}>{s}</li>)}</ul>
         </div>
       </section>
 
-      <section className="section">
-        <div className="wrap partner-lists">
-          <div className="foundation">
-            <h2>Who We Work With</h2>
-            <ul>
-              {firms.map((f) => <li key={f}>{f}</li>)}
-            </ul>
-          </div>
-          <div className="foundation">
-            <h2>How Monetira Can Support Your Team</h2>
-            <ul>
-              {support.map((s) => <li key={s}>{s}</li>)}
-            </ul>
-          </div>
-        </div>
+      <section className="pull">
         <div className="wrap">
-          <p className="capacity-line">Expand your team's capacity without the overhead of an additional full-time hire.</p>
+          <p className="rv">Expand your team's capacity <em>without the overhead</em> of an additional full-time hire.</p>
         </div>
       </section>
 
-      <section className="section section-ivory" aria-labelledby="options-title">
+      <section className="opts light" aria-labelledby="options-title">
         <div className="wrap">
-          <div className="section-head">
-            <h2 id="options-title">Partnership Options</h2>
-          </div>
-          <div className="svc-grid">
-            {options.map(([t, d]) => (
-              <div className="svc" key={t}>
-                <h3>{t}</h3>
-                <p>{d}</p>
-              </div>
+          <h2 id="options-title" className="rv">Partnership Options</h2>
+          <div className="tri">
+            {options.map(([t, d], i) => (
+              <article className="rv" key={t}><div className="n" aria-hidden="true">0{i + 1}</div><h3>{t}</h3><p>{d}</p></article>
             ))}
           </div>
-          <p className="work-note">
-            Engagements are primarily remote, and we work under your firm's confidentiality requirements.
-          </p>
+          <p className="note rv">Engagements are primarily remote, and we work under your firm's confidentiality requirements.</p>
         </div>
       </section>
 
-      <section className="final">
+      <section className="close" aria-labelledby="cl-h">
         <div className="wrap">
-          <h2>Have a project or partnership in mind?</h2>
-          <p>Tell us about your firm and the support you need, and we'll reply to discuss fit.</p>
-          <div className="cta-row">
-            <Link className="btn btn-white" to="/contact">Start a Conversation</Link>
-          </div>
+          <h2 id="cl-h" className="rv">Have a project or partnership in mind?</h2>
+          <p className="rv">Tell us about your firm and the support you need, and we'll reply to discuss fit.</p>
+          <div className="ctas rv"><Link className="btn solid" to="/contact">Start a Conversation</Link></div>
         </div>
       </section>
     </>

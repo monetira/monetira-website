@@ -5,15 +5,15 @@ export default function Privacy() {
   const email = site.contactEmail
   return (
     <>
-      <section className="page-head">
+      <section className="phead">
         <div className="wrap">
-          <h1>Privacy Policy</h1>
-          <p className="lede">Last updated: {site.privacyLastUpdated}</p>
+          <h1 className="rv">Privacy Policy</h1>
+          <p className="lede rv">Last updated: {site.privacyLastUpdated}</p>
         </div>
       </section>
 
-      <section className="section">
-        <div className="wrap narrow prose">
+      <section className="priv">
+        <div className="wrap"><div className="col">
           <p>
             Monetira.com is operated by Sevenfold, LLC d/b/a Monetira ("Monetira," "we," "us" or "our").
           </p>
@@ -43,7 +43,7 @@ export default function Privacy() {
             For privacy questions or requests to access, correct or delete your information, contact{' '}
             <a href={`mailto:${email}`}>{email}</a>.
           </p>
-        </div>
+        </div></div>
       </section>
     </>
   )
