@@ -7,7 +7,8 @@ import "@fontsource/source-sans-3/400.css"
 import "@fontsource/source-sans-3/600.css"
 import "@fontsource/source-sans-3/700.css"
 import App from './App'
-import './styles/index.css'
+// Redesign (Dec 2026). The previous stylesheet, index.css, is kept in the project but no longer loaded.
+import './styles/site.css'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

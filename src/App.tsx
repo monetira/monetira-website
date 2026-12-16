@@ -44,6 +44,22 @@ function PageEffects() {
     }
     window.scrollTo(0, 0)
   }, [pathname, hash])
+
+  // Scroll reveals for the current page (redesign, Dec 2026). Reduced motion shows everything at once.
+  useEffect(() => {
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    const els = document.querySelectorAll('.rv,.pic,.dl,.hl,.pr li')
+    if (reduce) {
+      els.forEach((e) => e.classList.add('in'))
+      return
+    }
+    const io = new IntersectionObserver(
+      (es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target) } }),
+      { threshold: 0.18, rootMargin: '0px 0px -8% 0px' },
+    )
+    els.forEach((e) => io.observe(e))
+    return () => io.disconnect()
+  }, [pathname])
   return null
 }
 
@@ -54,6 +70,17 @@ export default function App() {
       <PageEffects />
       <Navigation />
       <main id="main">
+        <RoutedPages />
+      </main>
+      <Footer />
+    </>
+  )
+}
+
+function RoutedPages() {
+  const { pathname } = useLocation()
+  return (
+    <div className="page" key={pathname}>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/capabilities" element={<Capabilities />} />
@@ -65,8 +92,6 @@ export default function App() {
           <Route path="/privacy" element={<Privacy />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
-      </main>
-      <Footer />
-    </>
+    </div>
   )
 }
