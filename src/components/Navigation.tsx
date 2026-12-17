@@ -61,6 +61,7 @@ export default function Navigation() {
           <span>MONETIRA</span>
         </Link>
         <ul className="links">
+          <li><NavLink to="/" end className={cls}>Home</NavLink></li>
           {links.map((l) => (
             <li key={l.to}><NavLink to={l.to} className={cls}>{l.label}</NavLink></li>
           ))}

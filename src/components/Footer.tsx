@@ -12,6 +12,7 @@ export default function Footer() {
             <small className="fbrand">Every Dollar Counts.</small>
           </div>
           <nav aria-label="Footer">
+            <Link to="/">Home</Link>
             <Link to="/capabilities">Capabilities</Link>
             <Link to="/partners">Partner With Us</Link>
             <Link to="/about">About Us</Link>
