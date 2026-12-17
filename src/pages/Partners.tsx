@@ -21,14 +21,17 @@ const support = [
 ]
 
 const options = [
-  ['Project and Subcontract Engagements', 'Scope, timeline and compensation are agreed before work begins.'],
+  [
+    'Project and Subcontract Engagements',
+    'Hourly, fixed-fee and retainer arrangements are available, with scope, timelines and compensation agreed upon before work begins.',
+  ],
   [
     'White-Label Support',
     "Work delivered under your firm's brand, with flexible arrangements for client communication, relationship management and project delivery.",
   ],
   [
-    'Referral and Revenue-Sharing Arrangements',
-    "When a client need fits a partner's expertise, we are open to referral and revenue-sharing arrangements in either direction.",
+    'Strategic Partnerships and Referrals',
+    'Monetira welcomes mutually beneficial referral relationships and collaborative opportunities. Performance-based incentives may also be incorporated into paid project engagements.',
   ],
 ]
 
