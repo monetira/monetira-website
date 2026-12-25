@@ -206,6 +206,7 @@ function startHome(go: (to: string) => void): () => void {
   let gl: WebGLRenderingContext | null = null
   let tex: WebGLTexture | null = null
   const c2 = eye2.getContext('2d')!
+  const fb = new Image(); fb.src = asset('media/eye-still.webp'); fb.alt = ''; fb.className = 'eyestill'; peek.appendChild(fb)
   let finVisible = false, heroVisible = true
 
   function clearText() {
@@ -233,14 +234,15 @@ function startHome(go: (to: string) => void): () => void {
     if (mob) { hcopy.style.top = top + ch + 4 + 'px'; hero.style.height = Math.max(h, top + ch + 4 + hcopy.offsetHeight + 60) + 'px' }
     else { hcopy.style.top = ''; hero.style.height = '' }
     const narrow = w <= 900, w2 = narrow ? w * 0.17 : Math.max(60, w * 0.07)
-    const ch2 = narrow ? Math.min(380, h * 0.46) : Math.min(fin.clientHeight * 0.78, h * 0.72), cw2 = ch2 * AR, edge2 = w2, boxL = edge2 - (1 - EDGE) * cw2, clipL = edge2 - 0.13 * cw2
-    Object.assign(wall2.style, { width: w2 + 'px', height: narrow ? ch2 + 50 + 'px' : '' })
-    Object.assign(peek.style, narrow ? { left: '0', top: '0', width: '100%', height: ch2 + 40 + 'px', right: '', bottom: '' } : { left: clipL + 'px', right: '0', top: 'auto', bottom: '0', height: ch2 + 20 + 'px', width: '' })
-    Object.assign(eye2.style, { left: (narrow ? boxL : boxL - clipL) + 'px', top: (narrow ? 30 : 20) + 'px', width: cw2 + 'px', height: ch2 + 'px' })
+    const ch2 = narrow ? Math.min(300, h * 0.36, w * 0.85) : Math.min(fin.clientHeight * 0.78, h * 0.72), cw2 = ch2 * AR, edge2 = w2, boxL = edge2 - (1 - EDGE) * cw2, clipL = edge2 - 0.13 * cw2
+    Object.assign(wall2.style, { width: w2 + 'px', height: narrow ? ch2 + 30 + 'px' : '' })
+    Object.assign(peek.style, narrow ? { left: '0', top: '0', width: '100%', height: ch2 + 30 + 'px', right: '', bottom: '' } : { left: clipL + 'px', right: '0', top: 'auto', bottom: '0', height: ch2 + 20 + 'px', width: '' })
+    Object.assign(eye2.style, { left: (narrow ? boxL : boxL - clipL) + 'px', top: (narrow ? 15 : 20) + 'px', width: cw2 + 'px', height: ch2 + 'px' })
     const d = Math.min(window.devicePixelRatio || 1, 2)
     cv.width = Math.round(cw * d); cv.height = Math.round(ch * d)
     if (gl) gl.viewport(0, 0, cv.width, cv.height)
     eye2.width = Math.round(cw2 * d); eye2.height = Math.round(ch2 * d)
+    peek.classList.remove('live')
     peek.querySelectorAll('img').forEach((im) => { im.style.cssText = eye2.style.cssText; im.style.display = 'block' })
     requestAnimationFrame(clearText)
   }
@@ -273,7 +275,7 @@ function startHome(go: (to: string) => void): () => void {
         gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, vid)
         gl.clear(gl.COLOR_BUFFER_BIT)
         gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4)
-        if (finVisible) { c2.clearRect(0, 0, eye2.width, eye2.height); c2.drawImage(cv, 0, 0, eye2.width, eye2.height) }
+        if (finVisible) { c2.clearRect(0, 0, eye2.width, eye2.height); c2.drawImage(cv, 0, 0, eye2.width, eye2.height); peek.classList.add('live') }
       } catch { useStill(); return }
     }
     if ('requestVideoFrameCallback' in vid) (vid as HTMLVideoElement & { requestVideoFrameCallback: (cb: () => void) => number }).requestVideoFrameCallback(draw)
@@ -285,7 +287,7 @@ function startHome(go: (to: string) => void): () => void {
     still = true
     cv.style.display = 'none'; eye2.style.display = 'none'
     const a = new Image(); a.src = asset('media/eye-still.webp'); a.alt = ''; actor.appendChild(a)
-    const b = new Image(); b.src = asset('media/eye-still.webp'); b.alt = ''; peek.appendChild(b)
+    peek.classList.remove('live')
     layout()
   }
 
@@ -348,7 +350,7 @@ function startHome(go: (to: string) => void): () => void {
   })
 
   // scroll-linked: iris, engagement line, quote words
-  const io1 = new IntersectionObserver((es) => es.forEach((e) => { finVisible = e.isIntersecting; if (e.isIntersecting) fin.classList.add('in') }), { threshold: 0.25 })
+  const io1 = new IntersectionObserver((es) => es.forEach((e) => { finVisible = e.isIntersecting; if (e.isIntersecting) { fin.classList.add('in'); if (vid.paused && !still && !reduce) vid.play().catch(() => {}) } }), { threshold: 0.25 })
   io1.observe(fin)
   const io2 = new IntersectionObserver((es) => es.forEach((e) => (heroVisible = e.isIntersecting)))
   io2.observe(hero)
@@ -384,7 +386,7 @@ function startHome(go: (to: string) => void): () => void {
   else if (initGL()) {
     vid.play().then(() => {}, () => useStill())
     draw()
-    timers.push(window.setTimeout(() => { if (vid.readyState < 2) useStill() }, 6000))
+    timers.push(window.setTimeout(() => { if (vid.readyState < 2 || (vid.paused && !document.hidden)) useStill() }, 6000))
   } else useStill()
 
   return () => {
