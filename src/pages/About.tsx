@@ -56,7 +56,7 @@ export default function About() {
 
   return (
     <>
-      <section className="phead">
+      <section className="phead ahead">
         <div className="wrap">
           <span className="eyebrow rv">About Us</span>
           <h1 className="rv">About Monetira</h1>
